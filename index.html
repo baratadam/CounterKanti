@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Counter</title>
+ </head>
+<body>
+  <header>Counter</header>
+  <main>
+    <div class="counter-container">
+      <div class="counter-label">Counter value:</div>
+      <div class="counter-value" id="counter">0</div>
+
+    
+      <div class="button-row">
+        <button onclick="changeCounter(-1)">−</button>
+        <button onclick="changeCounter(1)">+</button>
+      </div>
+
+      
+      <div class="button-row-large">
+        <button onclick="changeCounter(-10)">-10</button>
+        <button onclick="changeCounter(10)">+10</button>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    let counter = 0;
+    const counterDisplay = document.getElementById('counter');
+
+    function changeCounter(amount) {
+      counter += amount;
+      counterDisplay.textContent = counter;
+    }
+  </script>
+</body>
+</html>
