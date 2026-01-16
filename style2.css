@@ -1,0 +1,13 @@
+.custom-wrapper {
+  height: 30vh;
+  border: 1px solid black;
+}
+
+.custom-column {
+  margin: 2px;
+  border: 1px solid black;
+}
+
+.custom-wrapper-alt {
+  height: 30vh;
+}
